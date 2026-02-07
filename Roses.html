@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Happy Rose Day 🌹</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      background: linear-gradient(135deg, #ff416c, #ff4b2b);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-family: 'Segoe UI', sans-serif;
+      color: white;
+      text-align: center;
+    }
+
+    .box {
+      background: rgba(0,0,0,0.3);
+      padding: 40px;
+      border-radius: 20px;
+      box-shadow: 0 15px 40px rgba(0,0,0,0.4);
+      max-width: 420px;
+    }
+
+    h1 {
+      margin-bottom: 15px;
+      font-size: 2.3rem;
+    }
+
+    #shayari {
+      font-size: 1.2rem;
+      line-height: 1.7;
+      margin-top: 20px;
+      display: none;
+    }
+
+    button {
+      padding: 14px 30px;
+      border: none;
+      border-radius: 30px;
+      background: #ff2e63;
+      color: white;
+      font-size: 1.1rem;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      transform: scale(1.08);
+      background: #ff1744;
+    }
+
+    .rose {
+      font-size: 3rem;
+      margin-top: 20px;
+      animation: float 2s infinite;
+    }
+
+    @keyframes float {
+      0% { transform: translateY(0); }
+      50% { transform: translateY(-12px); }
+      100% { transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="box">
+    <h1>🌹 Happy Rose Day 🌹</h1>
+
+    <button onclick="playLove()"> My Love Swati ❤️</button>
+
+    <p id="shayari">
+      Sukoon milta hai tere pass aakar<br>
+      Jo milta kisi aur se nahi💖<br><br>
+      Ishq hai ye kuchh aur nahi maloom,<br>
+      magar jo tujhse hai wo kisi aur se nahi 🌹
+    </p>
+
+    <div class="rose">🌹</div>
+  </div>
+
+  <audio id="song">
+    <source src="roseday.mpeg" type="audio/mpeg">
+  </audio>
+
+  <script>
+    function playLove() {
+      document.getElementById("song").play();
+      document.getElementById("shayari").style.display = "block";
+    }
+  </script>
+
+</body>
+</html>
